@@ -10,8 +10,9 @@ I decided to implement this as an exercise when I was learning about source-filt
 
 This demo uses List 28 of the [Harvard sentences](https://www.voiptroubleshooter.com/open_speech/american.html):
 
-[Original audio](https://github.com/tcswp/lpc10/demo/OSR_us_000_0060_8k.wav)
--> [Reconstructed audio](https://github.com/tcswp/lpc10/demo/OSR_us_000_0060_8k_reconstructed.wav)
+[Original audio](https://github.com/user-attachments/files/27595458/OSR_us_000_0060_8k.wav)
+-> [Reconstructed audio](https://github.com/user-attachments/files/27595509/OSR_us_000_0060_8k_reconstructed.wav)
+
 
 ## Areas of improvement:
 - Quantize the parameters to the exact bit allotment to better simulate the encoder in the FIPS 137 standard or the TI chip
